@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playwright Practice Page</title>
+</head>
+<body>
+    <h1>Welcome to the Playwright Practice Page</h1>
+
+    <p data-testid="welcome-message">This page is designed for automation practice. Explore the elements below.</p>
+
+    <!-- Section 1: Text Input and Button -->
+    <section>
+        <h2>User Information</h2>
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="Enter username here">
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password">
+        </div>
+        <button id="submit-button" name="submit-button" onclick="alert('Form submitted!')">Submit Form</button>
+    </section>
+
+    <!-- Section 2: Dropdown -->
+    <section>
+        <h2>Select Your Favorite Color</h2>
+        <select id="color-select">
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="green">Green</option>
+        </select>
+    </section>
+
+    <!-- Section 3: Checkboxes and Radio Buttons -->
+    <section>
+        <h2>Choose Your Interests</h2>
+        <input type="checkbox" id="coding" name="interests" value="coding">
+        <label for="coding">Coding</label><br>
+        <input type="checkbox" id="testing" name="interests" value="testing" checked>
+        <label for="testing">Testing</label><br>
+
+        <h3>Select Gender</h3>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+    </section>
+
+    <!-- Section 4: Links -->
+    <section>
+        <h2>Useful Links</h2>
+        <ul>
+            <li><a href="

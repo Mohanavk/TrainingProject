@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Playwright Locator Practice</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .card { border: 1px solid #ccc; padding: 15px; margin: 10px 0; border-radius: 5px; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <h1>Playwright Locator Practice Page</h1>
+
+    <!-- getByRole: button, link, heading -->
+    <button id="submitBtn">Submit</button>
+    <a href="#section1">Go to Section 1</a>
+
+    <!-- getByText -->
+    <p>Welcome to the Playwright locator practice page.</p>
+    <p>Click the button below to reveal a hidden message.</p>
+    <button onclick="document.getElementById('hiddenMsg').classList.remove('hidden')">
+        Show Message
+    </button>
+    <p id="hiddenMsg" class="hidden">🎉 You found the hidden message!</p>
+
+    <!-- getByLabel -->
+    <form>
+        <label for="username">Username:</label>
+        <input id="username" type="text" name="username">
+
+        <label for="password">Password:</label>
+        <input id="password" type="password" name="password">
+
+        <!-- getByPlaceholder -->
+        <input type="email" placeholder="Enter your email">
+
+        <!-- getByTestId -->
+        <input type="text" data-testid="search-box" placeholder="Search here">
+    </form>
+
+    <!-- getByAltText -->
+    <img src="https://via.placeholder.com/150" alt="Sample placeholder image">
+
+    <!-- getByTitle -->
+    <button title="Click to download">Download</button>
+
+    <!-- getByRole: checkbox, radio -->
+    <div class="card">
+        <h2>Preferences</h2>
+        <label>
+            <input type="checkbox" name="subscribe"> Subscribe to newsletter
+        </label>
+        <label>
+            <input type="radio" name="gender" value="male"> Male
+        </label>
+        <label>
+            <input type="radio" name="gender" value="female"> Female
+        </label>
+    </div>
+
+    <!-- getByRole: list, listitem -->
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ul>
+
+    <!-- getByRole: table -->
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Language</th>
+                <th>Creator</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Python</td>
+                <td>Guido van Rossum</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Brendan Eich</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
