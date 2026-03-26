@@ -24,7 +24,7 @@ test("Verify CSS locator",async({page})=>{
     //tag with class and attribute
     await page.locator(".search-box-text[name='q']").fill("T-shirts");
 
-    await page.waitForTimeout(5000);
+    //await page.waitForTimeout(5000);
 
 
 });
