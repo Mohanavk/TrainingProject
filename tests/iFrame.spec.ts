@@ -12,17 +12,10 @@ await frame.locator("#loginBtn").click();
 
  })
 
-
-
-
-
-
-
-
-/* test("Handling iframes",async({page})=>{
+test("Handling iframes1",async({page})=>{
 
 await page.goto("https://ui.vision/demo/webtest/frames/")
-/* //await page.goto("https://www.cnn.com/")
+//await page.goto("https://www.cnn.com/")
 
 //to know the number of frames on a webpage
 const frames=page.frames();
@@ -31,23 +24,23 @@ console.log("Total frames:", frames.length)
 frames.forEach((frame, index) => {
 console.log(`Frame ${index}: ${frame.url()}`);
 
-}) */
+});
 
-/* //Approach 1: using page.frame().....
+//Approach 1: using page.frame().....
 const frame=page.frame({url:"https://ui.vision/demo/webtest/frames/frame_1.html"});
 
 if(frame){
 
 await frame.locator("[name='mytext1']").fill("Hello")
-}
+    }
 else{
     console.log("Frame is null");
-} */
+    }
 
 //using page.frameLocator().....
- page.frameLocator("[src='frame_3.html']")
+ //page.frameLocator("[src='frame_3.html']")
     
-);
+});
 
 
 
@@ -57,5 +50,3 @@ else{
 
 
 
-})
- */
